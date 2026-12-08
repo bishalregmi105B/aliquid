@@ -1,0 +1,28 @@
+name: aliquid
+description: >
+  iOS 26 Liquid Glass UI design system & Impeller shader engine by Ashlya for
+  Flutter (Android, iOS, Desktop, Web). Real-time fragment refraction,
+  dispersion, Fresnel lighting, spring physics, and 90+ UI components.
+version: 1.0.0
+homepage: https://github.com/bishalregmi105B/aliquid
+repository: https://github.com/bishalregmi105B/aliquid
+issue_tracker: https://github.com/bishalregmi105B/aliquid/issues
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  shaders:
+    - shaders/liquid_glass_lens.frag
+    - shaders/liquid_glass_gather.frag
+    - shaders/liquid_glass_wave.frag

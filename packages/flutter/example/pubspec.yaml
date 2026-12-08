@@ -1,0 +1,21 @@
+name: aliquid_example
+description: Showcase app for aliquid by Ashlya (all 90+ iOS 26 Liquid Glass UI components on Android and iOS).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  aliquid:
+    path: ../
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
